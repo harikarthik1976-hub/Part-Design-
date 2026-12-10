@@ -37,6 +37,8 @@ These tools help in developing accurate and complex mechanical components.
     
 ### **4. Output**
 
+https://drive.google.com/drive/folders/108Hvd_VTAoAn9C5Su5zptPy3rQknOBvz?usp=drive_link
+
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c5d7e32b-bb23-464e-9ad0-e0d639f88940" />
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/21ac5db4-279b-44cd-b04f-dc6880b86dcd" />
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/a9b7f664-ccf3-40dc-a379-63112b1854c8" />
