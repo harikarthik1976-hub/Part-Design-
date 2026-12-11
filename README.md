@@ -41,6 +41,8 @@ https://drive.google.com/file/d/1wDQWuDUOgEUXEDoXHbXxO-uN_IcE6zRV/view?usp=drive
 https://drive.google.com/file/d/1neY4T0r1ydEGeSkqBDl8aNfCfqjOfGl3/view?usp=drive_link
 
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/723eb106-4aa4-42b4-ac20-0b74ea57fe2d" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0cde8364-6aee-4d21-8513-beeea955b7fe" />
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c5d7e32b-bb23-464e-9ad0-e0d639f88940" />
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/21ac5db4-279b-44cd-b04f-dc6880b86dcd" />
